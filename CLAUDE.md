@@ -25,5 +25,5 @@ keeping the newest N (default 2) per destination. Python 3.10+, run by Windows T
 - Never log the password (7-Zip errors are scrubbed before logging).
 
 ## Test
-- `python -m pytest` (on Rocket, from WSL: `~/.venvs/magpie/bin/python -m pytest`). Tests that build real archives
+- `python -m pytest` (on Goku, from WSL: `~/.venvs/magpie/bin/python -m pytest`). Tests that build real archives
   are skipped where 7-Zip isn't installed (as in WSL); the rest use a stand-in archive.

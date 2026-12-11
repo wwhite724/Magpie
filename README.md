@@ -14,7 +14,7 @@ Each destination keeps this machine's **two newest** archives, and Magpie delete
    `prune_before_upload` set (see the config reference), which makes room first.
 4. Deletes the staging copy once every destination has it. If any upload failed, the copy stays in `staging/`.
 
-The machine name is part of the file name, so Apollo and Rocket can share the same destination folders without deleting
+The machine name is part of the file name, so Goku and Gohan can share the same destination folders without deleting
 each other's backups.
 
 ## Setup (on each PC)
