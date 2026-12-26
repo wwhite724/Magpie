@@ -1,9 +1,9 @@
 {
   "machine_name": "",
   "sources": [
-    "%USERPROFILE%\Documents",
-    "%USERPROFILE%\Pictures",
-    "C:\dev"
+    "%USERPROFILE%\\Documents",
+    "%USERPROFILE%\\Pictures",
+    "C:\\dev"
   ],
   "excludes": [
     "node_modules",
@@ -22,14 +22,14 @@
   "keep": 2,
   "staging_dir": "staging",
   "log_dir": "logs",
-  "seven_zip_path": "C:\Program Files\7-Zip\7z.exe",
+  "seven_zip_path": "C:\\Program Files\\7-Zip\\7z.exe",
   "rclone_path": "rclone",
   "compression_level": 5,
   "destinations": [
     {
       "name": "truenas",
       "type": "folder",
-      "path": "\\truenas\backups\magpie"
+      "path": "\\\\truenas\\backups\\magpie"
     },
     {
       "name": "gdrive",

@@ -25,8 +25,8 @@ each other's backups.
    winget install 7zip.7zip
    winget install Rclone.Rclone
    ```
-2. Set up Google Drive in rclone: run `rclone config`, create a new remote named `gdrive` of type `drive` with scope `drive`,
-   and sign in through the browser.
+2. Set up Google Drive in rclone: run `rclone config`, create a new remote named `gdrive` of type `drive` with Magpie's own
+   OAuth client ID and secret (never leave them blank) and scope `drive.file`, and sign in through the browser.
    Check it with `rclone lsd gdrive:`.
 3. TrueNAS: create a dataset and an SMB share (for example `backups`) and a user with write access. Save the credentials
    in Windows so the task can use them:
